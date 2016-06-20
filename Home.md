@@ -58,20 +58,20 @@ And please don't modify any of the configs you download either, as that kinda de
 
 Mods that bundle CRP
 
-*MKS/OKS
-*Near Future Technologies
-*Karbonite
-*Asteroid Recycling Technologies
-*Freight Transportation Technologies
-*NearFuels
-*RealFuels
-*[KSPI-E](http://forum.kerbalspaceprogram.com/index.php?/topic/100190-112-ksp-interstellar-extended-1828-15-06-2016-new-quantum-singularity-reactor/)
-*DangIt!
+-MKS/OKS
+-Near Future Technologies
+-Karbonite
+-Asteroid Recycling Technologies
+-Freight Transportation Technologies
+-NearFuels
+-RealFuels
+-[KSPI-E](http://forum.kerbalspaceprogram.com/index.php?/topic/100190-112-ksp-interstellar-extended-1828-15-06-2016-new-quantum-singularity-reactor/)
+-DangIt!
 
 **Mods that are CRP Compliant**
 
 (Mods that are known to play well in the sandbox together)
 
-    Universal Storage
-    TAC Life Support
+-Universal Storage
+-TAC Life Support
 
