@@ -65,7 +65,7 @@ And please don't modify any of the configs you download either, as that kinda de
     Freight Transportation Technologies
     NearFuels
     RealFuels
-    KSPI-E
+    [[KSPI-E]]
     DangIt!
 
 **Mods that are CRP Compliant**
