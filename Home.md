@@ -56,7 +56,7 @@ Since CRP is based on the stock resource system, it's super lightweight! Include
 
 And please don't modify any of the configs you download either, as that kinda defeats the entire purpose, and is downright mean :wink: Lastly, don't supersede CRP resources with your own definitions for any of the included resources - that's almost as bad as modifying them. The whole point of the club is that we all play nice. If you want in the club, awesome! But please don't join the club just to trash the clubhouse :P
 
-**Mods that bundle CRP**
+Mods that bundle CRP
 
     MKS/OKS
     Near Future Technologies
@@ -65,7 +65,7 @@ And please don't modify any of the configs you download either, as that kinda de
     Freight Transportation Technologies
     NearFuels
     RealFuels
-    [KSPI-E](http://forum.kerbalspaceprogram.com/index.php?/topic/100190-112-ksp-interstellar-extended-1828-15-06-2016-new-quantum-singularity-reactor/)
+    KSPI-E
     DangIt!
 
 **Mods that are CRP Compliant**
